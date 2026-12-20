@@ -15,7 +15,7 @@ mkdir -p out
 MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
-The script creates the folder named by `MAKEFUN_OUTPUT_DIR` when that variable is set, and uses `/output` otherwise. It prints the character count on standard error.
+The script creates the folder named by `MAKEFUN_OUTPUT_DIR` when that variable is set. If that variable is unset, it uses `OUTPUT_DIR`, and `/output` when neither is set. It prints the character count on standard error.
 
 ## Output
 
